@@ -1,12 +1,12 @@
 # Appie.run MCP server
 
-Find Reddit threads and draft replies, track LinkedIn profiles and leads, write on-brand articles, run AI chatbots and create trackable short links from Cursor, Claude or any other [Model Context Protocol](https://modelcontextprotocol.io) client.
+Find Reddit threads and draft replies, write on-brand articles, run AI chatbots, create trackable short links and dub videos into other languages from Cursor, Claude or any other [Model Context Protocol](https://modelcontextprotocol.io) client.
 
 [Appie.run](https://appie.run) is an AI marketing stack that learns your brand from your website. This hosted MCP server gives your AI client the same brand context, so the content and answers it produces sound like you.
 
 ## Try it free
 
-New Appie.run accounts get **500 free credits**, no credit card needed. That's enough for about 5 light articles or 500 chatbot replies. Read tools never spend credits.
+New Appie.run accounts get **500 one-time signup credits**, no credit card needed. That's enough for about 5 light articles or 500 chatbot replies. Read tools never spend credits. When you need more, buy a credit pack with PayPal: 1,000 credits for $10, 3,000 for $30 or 6,000 for $60.
 
 ## Quick start
 
@@ -41,11 +41,11 @@ The plugin ships no code or hooks. It includes the five instruction-only agent s
 ## What you can do
 
 - **Find Reddit conversations worth joining.** Save keywords and competitors, list matching Reddit threads, and draft a reply for any thread. Appie never posts to Reddit; you paste the reply yourself.
-- **Track LinkedIn profiles and leads.** Add the LinkedIn profiles you want to track and list the leads, with email and phone when a lookup has found them.
 - **Write articles in your voice.** Start a light (~500 words) or deeply researched (~3,000 words) article using an author profile trained on your writing samples, then check its status until the draft is ready.
 - **Manage brand context.** Read and update the project Brain: your website, about text, brand voice, key messages, ideal customer and competitors.
 - **Build and query chatbots.** Create a chatbot, train it on text, URLs, sitemaps or your Appie articles, and ask it questions.
 - **Create and track short links.** Make links on `s.appie.run` and see clicks and unique visitors for the last 30 days.
+- **Dub videos into other languages.** Save a source video by public URL, start dubbing into the languages you pick, review and approve the scripts, add captions and fetch the finished video URLs. Each new language costs 350 credits. Appie does not post the videos; you publish them yourself.
 
 ### Try asking your AI client
 
@@ -53,11 +53,11 @@ The plugin ships no code or hooks. It includes the five instruction-only agent s
 - "Create a support chatbot and train it on our sitemap."
 - "Make a short link for our pricing page and show me last month's clicks."
 - "Find Reddit threads where people ask for alternatives to our competitors, and draft a reply for the best one."
-- "Track this LinkedIn profile and list the latest leads."
+- "Dub this product video into Hindi and Spanish, and give me the finished video links."
 
 ## Tools
 
-21 tools across short links, articles, the Brain, chatbots, Reddit and LinkedIn.
+30 tools across short links, articles, the Brain, chatbots, Reddit and Video Dub.
 
 | Tool | What it does | Cost |
 |---|---|---|
@@ -79,9 +79,18 @@ The plugin ships no code or hooks. It includes the five instruction-only agent s
 | `update_reddit_settings` | Sets Reddit keywords, competitors or reply guidance (up to 25 items per list) | Free |
 | `list_reddit_mentions` | Lists Reddit threads for saved keywords and competitors, with the latest reply draft | Free to list; a scan runs at most once a day for 10 credits |
 | `draft_reddit_reply` | Drafts a reply for one Reddit thread; you post it yourself | 2 credits |
-| `get_linkedin_profiles` | Lists the LinkedIn profiles the project tracks | Free |
-| `set_linkedin_profile` | Adds or updates a tracked LinkedIn profile | Free to save; scheduled scans cost 30 credits |
-| `list_linkedin_leads` | Lists leads, with email and phone once a lookup has found them | Free to list; lookups cost 5 credits per lead |
+| `list_video_dub_products` | Lists the products a dub can use (id, name, URL) | Free |
+| `list_video_dub_languages` | Lists dubbing languages and translation modes | Free |
+| `list_video_dubs` | Lists your Video Dub jobs, newest first | Free |
+| `get_video_dub` | Reads one dub, its language scripts and finished video URLs | Free |
+| `create_video_dub` | Saves a source video from a public URL; does not start translation | Free |
+| `start_video_dub` | Starts dubbing into the target languages, with optional translation and caption modes | 350 credits per new language |
+| `retry_video_dub` | Retries failed languages that have no output video | 350 credits per retried language |
+| `apply_video_dub_caption` | Applies captions to finished languages | Free (no dubbing credits) |
+| `approve_video_dub_script` | Saves a language script and starts rendering | Free |
+| `list_video_dub_captions` | Lists standalone caption jobs | Free |
+| `get_video_dub_caption` | Reads one caption job | Free |
+| `create_video_dub_captions` | Burns a caption onto videos from public URLs (up to 30) | Free (no dubbing credits) |
 
 Every tool result includes `credits_remaining`. Writes spend the project's credits first, then the project owner's.
 
@@ -102,10 +111,10 @@ A key can only call tools for apps the person who generated it is allowed to use
 This repo also ships five agent skills in `skills/`:
 
 - `appie-reddit-marketing`: find Reddit threads for your keywords and competitors and draft replies you post yourself
-- `appie-linkedin-growth`: track LinkedIn profiles and list leads
 - `appie-article-writer`: light or deeply researched articles in your voice
 - `appie-chatbot`: build, train and chat with project chatbots
 - `appie-url-shortener`: short links and click stats
+- `appie-video-dub`: dub a video into other languages, approve scripts and add captions
 
 Install them with:
 

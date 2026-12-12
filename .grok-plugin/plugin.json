@@ -1,7 +1,7 @@
 {
   "name": "appie",
-  "version": "1.1.0",
-  "description": "Appie.run hosted MCP server: find Reddit threads and draft replies, track LinkedIn profiles and leads, write articles in your brand voice, read and update brand context, train and query website chatbots, and create trackable short links. Requires an Appie.run project API key in APPIE_API_KEY.",
+  "version": "1.1.1",
+  "description": "Appie.run hosted MCP server: find Reddit threads and draft replies, write articles in your brand voice, read and update brand context, train and query website chatbots, create trackable short links and dub videos into other languages. Requires an Appie.run project API key in APPIE_API_KEY.",
   "author": {
     "name": "Appie.run",
     "url": "https://github.com/appierun"
@@ -13,6 +13,6 @@
     "appie.run",
     "appie mcp",
     "reddit",
-    "linkedin"
+    "video dubbing"
   ]
 }
