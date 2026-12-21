@@ -1,4 +1,6 @@
 # Appie.run MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-appierun-appie-mcp-d016ec27/badge.svg)](https://www.tensorblock.co/mcp/servers/github-appierun-appie-mcp-d016ec27)
+
 
 Find Reddit threads and draft replies, write on-brand articles, run AI chatbots, create trackable short links and dub videos into other languages from Cursor, Claude or any other [Model Context Protocol](https://modelcontextprotocol.io) client.
 
